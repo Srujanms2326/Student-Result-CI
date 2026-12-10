@@ -12,13 +12,13 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat 'py -m pip install pytest'
+                bat '"C:\\Users\\sures\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m pip install pytest'
             }
         }
 
         stage('Unit Testing') {
             steps {
-                bat 'py -m pytest -v'
+                bat '"C:\\Users\\sures\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m pytest -v'
             }
         }
     }
